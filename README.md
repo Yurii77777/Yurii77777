@@ -18,7 +18,7 @@ That robot on the right is a toy. I gave it to Claude as a body, and Claude driv
 ### What I work with
 
 | Frontend | TypeScript, React, Next.js, Astro |
-|---|---|
+|:---|:---|
 | **Backend** | Node.js, NestJS, PostgreSQL, pgvector, MongoDB |
 | **AI** | Claude Code, Codex, MCP, RAG, multi-agent orchestration |
 | **Quality** | Playwright, Vitest, Stryker, GitHub Actions, Docker |
