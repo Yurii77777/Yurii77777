@@ -1,7 +1,29 @@
-- 👋 Hi, I’m Yurii => Full-Stack JS Developer
-- 👀 I’m interested in development different web products, AI and game dev.
-- &#127957; My video blog - https://www.youtube.com/@magicCodeYourLife
+<img align="right" width="230" alt="A toy robot on two wheels that Claude drives" src="https://raw.githubusercontent.com/Yurii77777/dzyga/HEAD/docs/body_real.png">
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+# Hi, I'm Yurii
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yurii77777&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+**Full Stack AI Engineer.** TypeScript, React, Node.js, LLM agents.
+
+I take products from the first brief to production. In my own products AI agents write most of the code, and I decide what gets merged.
+
+That robot on the right is a toy. I gave it to Claude as a body, and Claude drives it.
+
+### Things to look at
+
+- **[dzyga](https://github.com/Yurii77777/dzyga)**: Claude drives a toy robot over Bluetooth, with an iPhone as its eyes
+- **[genius-ai](https://github.com/Yurii77777/genius-ai)**: a knowledge base for coding agents that only the owner can write, signed with Touch ID
+- **[mavka-ai](https://github.com/Yurii77777/mavka-ai)**: an experimental Ukrainian conversational system that runs on a CPU without a large language model
+- **[nestjs-telegram-bot](https://github.com/Yurii77777/nestjs-telegram-bot)**: a Telegram bot in NestJS, a simple example to start from
+
+### What I work with
+
+| | |
+|---|---|
+| **Frontend** | TypeScript, React, Next.js, Astro |
+| **Backend** | Node.js, NestJS, PostgreSQL, pgvector, MongoDB |
+| **AI** | Claude Code, Codex, MCP, RAG, multi-agent orchestration |
+| **Quality** | Playwright, Vitest, Stryker, GitHub Actions, Docker |
+
+### Where I talk about it
+
+YouTube, in Ukrainian: [МЕДЖІК: Fun & Code](https://www.youtube.com/@magicCodeYourLife)
