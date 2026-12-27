@@ -1,6 +1,6 @@
 <img align="right" width="230" alt="A toy robot on two wheels that Claude drives" src="https://raw.githubusercontent.com/Yurii77777/dzyga/HEAD/docs/body_real.png">
 
-# Hi, I'm Yurii
+### Hi, I'm Yurii
 
 **Full Stack AI Engineer.** TypeScript, React, Node.js, LLM agents.
 
@@ -17,9 +17,8 @@ That robot on the right is a toy. I gave it to Claude as a body, and Claude driv
 
 ### What I work with
 
-| | |
+| Frontend | TypeScript, React, Next.js, Astro |
 |---|---|
-| **Frontend** | TypeScript, React, Next.js, Astro |
 | **Backend** | Node.js, NestJS, PostgreSQL, pgvector, MongoDB |
 | **AI** | Claude Code, Codex, MCP, RAG, multi-agent orchestration |
 | **Quality** | Playwright, Vitest, Stryker, GitHub Actions, Docker |
